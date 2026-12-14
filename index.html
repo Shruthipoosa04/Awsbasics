@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Shruthi Poosa, a Computer Science student interested in cybersecurity and full-stack development.">
+  <title>Shruthi Poosa | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">SP<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">COMPUTER SCIENCE • CYBERSECURITY</p>
+        <h1>Hi, I'm <span>Shruthi Poosa.</span></h1>
+        <h2>Building useful things with code.</h2>
+        <p class="intro">I'm a Computer Science student interested in cybersecurity, full-stack development and emerging AI technologies. I enjoy learning by building practical projects.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work</a>
+          <a class="button secondary" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="Portfolio introduction card">
+        <div class="avatar">SP</div>
+        <p class="card-label">CURRENT FOCUS</p>
+        <h3>Secure & thoughtful software</h3>
+        <p>Learning, experimenting and improving one project at a time.</p>
+        <div class="status"><span></span> Open to learning opportunities</div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">A LITTLE ABOUT ME</p>
+        <h2>Curious by nature.<br><span>Practical by approach.</span></h2>
+      </div>
+      <p class="section-text">I am pursuing a B.Tech in Computer Science and Engineering with a focus on Cybersecurity. My interests include developing web applications, understanding security concepts and exploring how AI can make software more useful.</p>
+    </section>
+
+    <section class="section section-muted" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">WHAT I WORK WITH</p>
+          <h2>Skills & technologies</h2>
+        </div>
+        <div class="skill-grid">
+          <article class="skill-card"><span>01</span><h3>Programming</h3><p>Java · Python · SQL</p></article>
+          <article class="skill-card"><span>02</span><h3>Web development</h3><p>HTML · CSS · JavaScript · React</p></article>
+          <article class="skill-card"><span>03</span><h3>Tools & platforms</h3><p>Git · GitHub · Postman · Docker</p></article>
+          <article class="skill-card"><span>04</span><h3>Cloud fundamentals</h3><p>AWS concepts · S3 · IAM (learning)</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">SELECTED WORK</p>
+        <h2>Projects & experiments</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-top"><span class="project-number">01</span><span class="project-tag">AI · Research</span></div>
+          <h3>AURA-Lit</h3>
+          <p>An AI-assisted research discovery application designed to help users explore and organize academic papers.</p>
+          <p class="tech">Python · Streamlit · APIs</p>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-number">02</span><span class="project-tag">Web · IoT</span></div>
+          <h3>TwinTrap</h3>
+          <p>A project exploring detection of suspicious Evil Twin Wi-Fi access points with a connected web interface.</p>
+          <p class="tech">HTML · CSS · JavaScript · ESP8266</p>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-number">03</span><span class="project-tag">Cloud · Learning</span></div>
+          <h3>AWS Static Portfolio</h3>
+          <p>This responsive portfolio is a static website prepared as a hands-on learning project for AWS S3 hosting concepts. AWS deployment is not yet completed.</p>
+          <p class="tech">HTML · CSS · JavaScript · AWS S3 concepts</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-inner">
+        <div>
+          <p class="eyebrow">LET'S CONNECT</p>
+          <h2>Have an opportunity<br>or an idea?</h2>
+          <p class="contact-copy">I'd be happy to connect and learn more.</p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:your.shruthipoosa10@gmail.com" id="emailLink">Email me <span>↗</span></a>
+          <a href="https://www.linkedin.com/in/shruthi-poosa/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a>
+          <a href="https://github.com/Shruthipoosa04" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+          <p class="small-note">Before publishing, replace the sample email address in index.html with your own.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Shruthi Poosa</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
